@@ -116,7 +116,7 @@ for fila in anfs:
 
 Se utilizo la siguiente interfaz desarrollada con Qt Designer
 
-![Ventana Principal](https://github.com/fsatopna/OrdenaVectorXFrecYValorPY/blob/master/ordenaVecFrecValuePyQt5.jpg)
+![Ventana Principal](https://github.com/fsatopna/OrdenaVectorXFrecYValorPY/blob/master/ordenaVecFrecValuePyQt5.png)
 
 ## ordenaVecFrecValuePyQt5.ui
 
